@@ -10,7 +10,7 @@ local LocalPlayer = Players.LocalPlayer
 
 -- [ CẤU HÌNH ]
 local TARGET_PLACE_ID = 8737899170  -- Place ID mày yêu cầu
-local HOP_TIME = 65 
+local HOP_TIME = 9999 
 local THREAD_COUNT = 2
 local DELAY_TIME = 0.0167
 local isWorking = true
